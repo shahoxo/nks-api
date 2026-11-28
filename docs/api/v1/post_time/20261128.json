@@ -1,0 +1,232 @@
+[
+  {
+    "race_id": "202605050701",
+    "race_name": "2歳未勝利",
+    "distance": 1600,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 09:50:00 +0900"
+  },
+  {
+    "race_id": "202605050702",
+    "race_name": "2歳未勝利",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 10:25:00 +0900"
+  },
+  {
+    "race_id": "202605050703",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 1,
+    "race_place": "東京",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 10:50:00 +0900"
+  },
+  {
+    "race_id": "202605050704",
+    "race_name": "2歳新馬",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 8,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 11:20:00 +0900"
+  },
+  {
+    "race_id": "202605050705",
+    "race_name": "2歳新馬",
+    "distance": 1400,
+    "track_surface": 1,
+    "race_place": "東京",
+    "race_grade": 8,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 12:10:00 +0900"
+  },
+  {
+    "race_id": "202605050706",
+    "race_name": "2歳新馬",
+    "distance": 1600,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 8,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 12:40:00 +0900"
+  },
+  {
+    "race_id": "202605050707",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 2100,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 7,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 13:10:00 +0900"
+  },
+  {
+    "race_id": "202605050708",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "東京",
+    "race_grade": 6,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 13:40:00 +0900"
+  },
+  {
+    "race_id": "202605050709",
+    "race_name": "セレブレイシ",
+    "distance": 2100,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 6,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 14:15:00 +0900"
+  },
+  {
+    "race_id": "202605050710",
+    "race_name": "シャングリラ",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "東京",
+    "race_grade": 5,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 14:50:00 +0900"
+  },
+  {
+    "race_id": "202605050711",
+    "race_name": "キャピタルS",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "東京",
+    "race_grade": 11,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 15:25:00 +0900"
+  },
+  {
+    "race_id": "202605050712",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 2400,
+    "track_surface": 1,
+    "race_place": "東京",
+    "race_grade": 7,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 16:01:00 +0900"
+  },
+  {
+    "race_id": "202608050701",
+    "race_name": "2歳未勝利",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "京都",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 10:05:00 +0900"
+  },
+  {
+    "race_id": "202608050702",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "京都",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 10:35:00 +0900"
+  },
+  {
+    "race_id": "202608050703",
+    "race_name": "2歳未勝利",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 9,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 11:05:00 +0900"
+  },
+  {
+    "race_id": "202608050705",
+    "race_name": "2歳新馬",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 8,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 12:25:00 +0900"
+  },
+  {
+    "race_id": "202608050706",
+    "race_name": "2歳新馬",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "京都",
+    "race_grade": 8,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 12:55:00 +0900"
+  },
+  {
+    "race_id": "202608050707",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1800,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 7,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 13:25:00 +0900"
+  },
+  {
+    "race_id": "202608050708",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "京都",
+    "race_grade": 6,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 13:55:00 +0900"
+  },
+  {
+    "race_id": "202608050709",
+    "race_name": "栂尾特別",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "京都",
+    "race_grade": 6,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 14:31:00 +0900"
+  },
+  {
+    "race_id": "202608050710",
+    "race_name": "東山S",
+    "distance": 1400,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 5,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 15:05:00 +0900"
+  },
+  {
+    "race_id": "202608050711",
+    "race_name": "京都2歳S",
+    "distance": 2000,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 3,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 15:40:00 +0900"
+  },
+  {
+    "race_id": "202608050712",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1200,
+    "track_surface": 1,
+    "race_place": "京都",
+    "race_grade": 6,
+    "race_date": "2026-11-28",
+    "race_time": "2026-11-28 16:15:00 +0900"
+  }
+]
