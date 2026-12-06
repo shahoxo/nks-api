@@ -1,0 +1,352 @@
+[
+  {
+    "race_id": "202606050201",
+    "race_name": "2歳未勝利",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 09:50:00 +0900"
+  },
+  {
+    "race_id": "202606050202",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:20:00 +0900"
+  },
+  {
+    "race_id": "202606050203",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 1,
+    "race_place": "中山",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:50:00 +0900"
+  },
+  {
+    "race_id": "202606050205",
+    "race_name": "2歳新馬",
+    "distance": 1200,
+    "track_surface": 1,
+    "race_place": "中山",
+    "race_grade": 8,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:10:00 +0900"
+  },
+  {
+    "race_id": "202606050206",
+    "race_name": "2歳新馬",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 8,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:40:00 +0900"
+  },
+  {
+    "race_id": "202606050207",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 2500,
+    "track_surface": 1,
+    "race_place": "中山",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:10:00 +0900"
+  },
+  {
+    "race_id": "202606050208",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:40:00 +0900"
+  },
+  {
+    "race_id": "202606050209",
+    "race_name": "南総S",
+    "distance": 1200,
+    "track_surface": 1,
+    "race_place": "中山",
+    "race_grade": 5,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 14:10:00 +0900"
+  },
+  {
+    "race_id": "202606050210",
+    "race_name": "市川S",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 5,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 14:45:00 +0900"
+  },
+  {
+    "race_id": "202606050211",
+    "race_name": "ラピスラズリ",
+    "distance": 1200,
+    "track_surface": 1,
+    "race_place": "中山",
+    "race_grade": 11,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 15:20:00 +0900"
+  },
+  {
+    "race_id": "202606050212",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中山",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 16:15:00 +0900"
+  },
+  {
+    "race_id": "202609050201",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 09:40:00 +0900"
+  },
+  {
+    "race_id": "202609050202",
+    "race_name": "2歳未勝利",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:10:00 +0900"
+  },
+  {
+    "race_id": "202609050203",
+    "race_name": "2歳未勝利",
+    "distance": 1400,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:40:00 +0900"
+  },
+  {
+    "race_id": "202609050204",
+    "race_name": "2歳未勝利",
+    "distance": 2000,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 11:10:00 +0900"
+  },
+  {
+    "race_id": "202609050205",
+    "race_name": "2歳新馬",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 8,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:01:00 +0900"
+  },
+  {
+    "race_id": "202609050206",
+    "race_name": "2歳新馬",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 8,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:30:00 +0900"
+  },
+  {
+    "race_id": "202609050207",
+    "race_name": "2歳1勝クラス",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:01:00 +0900"
+  },
+  {
+    "race_id": "202609050208",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:30:00 +0900"
+  },
+  {
+    "race_id": "202609050209",
+    "race_name": "豊中特別",
+    "distance": 1800,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 14:01:00 +0900"
+  },
+  {
+    "race_id": "202609050210",
+    "race_name": "元町S",
+    "distance": 1800,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 5,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 14:35:00 +0900"
+  },
+  {
+    "race_id": "202609050211",
+    "race_name": "りんくうS",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "阪神",
+    "race_grade": 4,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 15:11:00 +0900"
+  },
+  {
+    "race_id": "202609050212",
+    "race_name": "3歳以上2勝クラス",
+    "distance": 1400,
+    "track_surface": 1,
+    "race_place": "阪神",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 16:01:00 +0900"
+  },
+  {
+    "race_id": "202607040201",
+    "race_name": "2歳未勝利",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:00:00 +0900"
+  },
+  {
+    "race_id": "202607040202",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1200,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 10:30:00 +0900"
+  },
+  {
+    "race_id": "202607040203",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 11:00:00 +0900"
+  },
+  {
+    "race_id": "202607040204",
+    "race_name": "2歳未勝利",
+    "distance": 1200,
+    "track_surface": 1,
+    "race_place": "中京",
+    "race_grade": 9,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 11:30:00 +0900"
+  },
+  {
+    "race_id": "202607040205",
+    "race_name": "2歳新馬",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "中京",
+    "race_grade": 8,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:20:00 +0900"
+  },
+  {
+    "race_id": "202607040206",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 12:50:00 +0900"
+  },
+  {
+    "race_id": "202607040207",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:20:00 +0900"
+  },
+  {
+    "race_id": "202607040208",
+    "race_name": "3歳以上1勝クラス",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 13:50:00 +0900"
+  },
+  {
+    "race_id": "202607040209",
+    "race_name": "栄特別",
+    "distance": 2200,
+    "track_surface": 1,
+    "race_place": "中京",
+    "race_grade": 7,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 14:20:00 +0900"
+  },
+  {
+    "race_id": "202607040210",
+    "race_name": "志摩特別",
+    "distance": 1600,
+    "track_surface": 1,
+    "race_place": "中京",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 15:01:00 +0900"
+  },
+  {
+    "race_id": "202607040211",
+    "race_name": "チャンピオン",
+    "distance": 1800,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 1,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 15:40:00 +0900"
+  },
+  {
+    "race_id": "202607040212",
+    "race_name": "鳴海特別",
+    "distance": 1400,
+    "track_surface": 2,
+    "race_place": "中京",
+    "race_grade": 6,
+    "race_date": "2026-12-06",
+    "race_time": "2026-12-06 16:25:00 +0900"
+  }
+]
